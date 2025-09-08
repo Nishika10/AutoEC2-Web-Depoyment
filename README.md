@@ -41,8 +41,8 @@ Follow these steps to set up and run the project on your EC2 instance:
 
 3. **Clone this repository**
    ```bash
-    git clone https://github.com/Nishika10/AutoEC2WebDeployment.git
-    cd AutoEC2WebDeployment
+    git clone https://github.com/Nishika10/AutoEC2-Web-Deployment.git
+    cd AutoEC2-Web-Deployment
 
 4. **Place your website file**
 
