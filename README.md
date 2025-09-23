@@ -95,7 +95,9 @@ Here’s an example of the deployed website:
 - Improved knowledge of **cloud infrastructure automation**.  
   
 
+## License
 
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 
 
